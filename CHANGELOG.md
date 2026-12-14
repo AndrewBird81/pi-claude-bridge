@@ -2,6 +2,7 @@
 
 ## UNRELEASED
 
+- **Fix: Prompt capture on pi 1.10** — Replay the model section before the working-directory section so the bridge can match pi's prompt.
 - **Fix: Claude's mid-turn status updates show as text, not thinking** — Opus 5.5 sends progress notes as `thinking` blocks labelled `narration` in their signature, so pi collapsed them as thoughts and long turns looked stalled. They now arrive as visible text, in order with tool calls, and replay to Claude as the signed thinking block they came as (same account only). Thinking blocks now appear when complete rather than streaming.
 
 ## 0.12.0 — 2026-11-10
